@@ -1,5 +1,5 @@
 # walkability
-
+## Proyecto realizado en conjunto con Paula Nieto y Matías Espinoza
 ## Build Setup
 
 ```bash
